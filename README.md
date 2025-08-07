@@ -1,4 +1,4 @@
-# T3 Tic Tac Toe
+# Tic Tac Toe
 
 A simple, modern Tic Tac Toe web app built with React, TypeScript, Vite, and Tailwind CSS.
 
