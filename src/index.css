@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-2: rgba(255, 255, 255, 0.12);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow, 0 10px 30px rgba(0, 0, 0, 0.3));
+}
+
+.btn {
+  @apply rounded-xl px-4 py-2 transition-all duration-200 font-semibold;
+  background: linear-gradient(135deg, #7c5cff, #00d1ff);
+  color: #0b1020;
+}
+
+.btn:disabled {
+  @apply opacity-60 cursor-not-allowed;
+}
+
+.tile {
+  @apply flex items-center justify-center rounded-2xl cursor-pointer select-none;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.06s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(124, 92, 255, 0.2);
+}
+
+.tile:active {
+  transform: translateY(0);
+}
+
+.badge {
+  @apply text-xs font-semibold px-2 py-1 rounded-full;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.fade-in {
+  animation: fadeIn 300ms ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
